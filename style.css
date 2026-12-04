@@ -186,3 +186,10 @@ footer {
         padding: 30px 15px;
     }
 }
+.intro-highlight {
+    font-size: 18px;
+    font-weight: bold;
+    color: #d4af37;
+    margin-top: 15px;
+    line-height: 1.6;
+}
